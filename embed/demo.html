@@ -1,0 +1,42 @@
+---
+layout: null
+nav_exclude: true
+search_exclude: true
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Guide box test page</title>
+  <style>body{font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;max-width:820px;margin:40px auto;padding:0 20px;color:#2b2b2b}</style>
+</head>
+<body>
+  <h1>Guide box test page</h1>
+  <p>This page shows how the guide box looks on a website outside the workshop site. The code for each box is shown under it.</p>
+
+  <h2>File naming</h2>
+  <div class="borealis-guide" data-guide="file-naming">
+    <a href="https://doi.org/10.5683/SP4/SP73CF">File naming guide (PDF)</a>
+  </div>
+  <pre><code>&lt;div class="borealis-guide" data-guide="file-naming"&gt;
+  &lt;a href="https://doi.org/10.5683/SP4/SP73CF"&gt;File naming guide (PDF)&lt;/a&gt;
+&lt;/div&gt;
+&lt;script src="https://ubc-library-rc.github.io/rdm/embed/guide-box.js" defer&gt;&lt;/script&gt;</code></pre>
+
+  <h2>Where to deposit, with a different opening line</h2>
+  <div class="borealis-guide" data-guide="where-to-deposit" data-intro="Not sure where your data should go? Our one-pager can help.">
+    <a href="https://doi.org/10.5683/SP4/KOMEGO">Where should I deposit my data? (PDF)</a>
+  </div>
+
+  <h2>All guide ids</h2>
+  <ul>
+  {%- for g in site.data.borealis_guides.guides %}
+    <li><code>{{ g.id }}</code>: <a href="https://doi.org/{{ g.doi | remove_first: 'doi:' }}">{{ site.data.borealis_versions[g.id].title | default: g.id }}</a></li>
+  {%- endfor %}
+  </ul>
+
+  <script src="{{ '/embed/guide-box.js' | relative_url }}" defer></script>
+</body>
+</html>
