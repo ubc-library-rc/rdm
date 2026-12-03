@@ -41,6 +41,20 @@
     "version": "1.0",
     "year": "2026"
   },
+  "comprehensive-dmp": {
+    "apa_authors": "Barsky, E.",
+    "checksum": "e5f36765c079a294b16043236469a09a",
+    "citation_version": "1",
+    "doi": "doi:10.5683/SP4/6HDO1Z",
+    "file_id": 1293026,
+    "filename": "DMPs_guide_comprehensive_v01.pdf",
+    "filesize": 772285,
+    "path": "content/guides/06_comprehensive-dmp_one-pager.pdf",
+    "release_date": "2026-12-02",
+    "title": "University of British Columbia Library guide: Comprehensive data management plans (Post-award)",
+    "version": "1.0",
+    "year": "2026"
+  },
   "data-dictionary": {
     "apa_authors": "Barsky, E., Hu, B., & Choy, V.",
     "checksum": "aba435278ff17bd34d36cc941ff34b18",
@@ -52,6 +66,20 @@
     "path": "content/guides/07_data-dictionary_one-pager.pdf",
     "release_date": "2026-11-25",
     "title": "University of British Columbia Library guide: Data dictionaries",
+    "version": "1.0",
+    "year": "2026"
+  },
+  "dataguide": {
+    "apa_authors": "Barsky, E., Choy, V., Hu, B., Brigham, D., Campbell, J., Lomness, A., Taylor, S., Mitchell, M., Henderson, L., Abel, J., & Soper, D.",
+    "checksum": "c54caa819a020c77a567441097587c1f",
+    "citation_version": "1",
+    "doi": "doi:10.5683/SP4/QUBZGT",
+    "file_id": 1282984,
+    "filename": "ubc_RDM_data_guide_v01.pdf",
+    "filesize": 921474,
+    "path": "content/guides/00_rdm-data-guide.pdf",
+    "release_date": "2026-12-02",
+    "title": "University of British Columbia Library research data management: comprehensive guide",
     "version": "1.0",
     "year": "2026"
   },
@@ -178,6 +206,20 @@
     "path": "content/guides/08_simplified-dmp_one-pager.pdf",
     "release_date": "2026-11-27",
     "title": "University of British Columbia Library guide: Simplified data management plans (Pre-award)",
+    "version": "1.0",
+    "year": "2026"
+  },
+  "where-to-deposit": {
+    "apa_authors": "Barsky, E.",
+    "checksum": "6635fc604dd321d73bc2fa2f431ee7b3",
+    "citation_version": "1",
+    "doi": "doi:10.5683/SP4/KOMEGO",
+    "file_id": 1282983,
+    "filename": "where_to_deposit_data_v01.pdf",
+    "filesize": 141658,
+    "path": "content/guides/06-4_where-to-deposit_one-pager.pdf",
+    "release_date": "2026-12-02",
+    "title": "University of British Columbia Library guide: Where to deposit data",
     "version": "1.0",
     "year": "2026"
   }

@@ -54,3 +54,12 @@ guides:
   - id: deidentification-manual
     doi: doi:10.5683/SP4/SZYQND
     path: content/guides/10-2_deidentification-manual_one-pager.pdf
+  - id: dataguide
+    doi: doi:10.5683/SP4/QUBZGT
+    path: content/guides/00_rdm-data-guide.pdf
+  - id: where-to-deposit
+    doi: doi:10.5683/SP4/KOMEGO
+    path: content/guides/06-4_where-to-deposit_one-pager.pdf
+  - id: comprehensive-dmp
+    doi: doi:10.5683/SP4/6HDO1Z
+    path: content/guides/06_comprehensive-dmp_one-pager.pdf

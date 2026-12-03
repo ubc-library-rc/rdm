@@ -11,6 +11,8 @@ Storing your data in a repository like Borealis makes it easy for other research
 
 Further, the Tri-Agencies in Canada (NSERC, CIHR, SSHRC) have introduced <a href="https://science.gc.ca/site/science/en/interagency-research-funding/policies-and-guidelines/research-data-management/tri-agency-research-data-management-policy" target="_blank">a policy</a> requiring some grant recipients to deposit their project data in a repository.
 
+{% include borealis-pdf.html id="where-to-deposit" collapsed=true intro='Not sure where to deposit your data? Check out our one-pager!' %}
+
 <p style="margin-top:25px;margin-left:30px">
 <img src="figures/data.jpeg" width="300"/>
 </p>
