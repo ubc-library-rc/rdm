@@ -80,8 +80,7 @@ UBC Library provides access to two robust, nationally-supported repositories for
 
 <p style="margin-bottom: 20px"></p>
 
-Refer to our <a href="https://osf.io/rc7de" target="_blank">one-pager</a> for more information regarding where you could deposit your data!
-{: .note}
+{% include borealis-pdf.html id="where-to-deposit" collapsed=true intro='Refer to our one-pager for more information regarding where you could deposit your data!' %}
 
 ## Data Licenses
 One of the benefits of depositing your research data is that it can be reused by other researchers for new purposes or analyses. To enable data reuse, you need to assign a license to your data that specifies how others can use it. A license defines what others may or may not do with your data. You may choose to assign a broad license that allows anyone to do whatever they like with your data, or you may assign a narrower license that restricts use to strictly non-commercial activities and requires attribution to the data creator each time it is used.

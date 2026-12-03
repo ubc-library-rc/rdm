@@ -16,8 +16,7 @@ has_toc: false
 {:toc}
 </details>
 
-Looking for a cheat sheet? Check out our <a href="https://osf.io/wmh5n" target="_blank">one-pager</a>!
-{: .note }
+{% include borealis-pdf.html id="comprehensive-dmp" collapsed=true %}
 
 ---
 

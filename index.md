@@ -24,6 +24,8 @@ The Research Commons is now offering bite-sized workshops "<b>Data Bites</b>" th
 - [License Research Data](content/09_License-Research-Data.md)
 - [De-identify Research Data](content/10_Anonymize-Research-Data.md)
 
+{% include borealis-pdf.html id="dataguide" collapsed=true intro='Looking for everything in one place? Our data guide summarizes all of these topics in one long document.' %}
+
 
 You can **find** and **sign up** for scheduled Data Bites workshops <a href="http://bit.ly/databites" target="_blank">here</a>.
 {: .note }
