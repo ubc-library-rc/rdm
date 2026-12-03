@@ -116,7 +116,9 @@ The same guide box can go on any web page, including WordPress, LibGuides or ano
 ```
 
 - `data-guide` is the guide's `id` from `_data/borealis_guides.yml`. The [test page](embed/demo.html) lists them all and shows how the box looks.
-- `data-intro="..."` changes the opening line, and `data-preview="open"` shows the preview open.
+- `data-title="..."` is the guide's name at the top of the box. Without it, the box shows the guide's full title from Borealis.
+- `data-intro="..."` changes the line under the name, and `data-preview="open"` shows the preview open.
+- The box takes its font and text size from the page it sits on.
 - The link inside the box is a safety net: if the script can't load, visitors still get the DOI.
 - The box reads `embed/guides.json` and the PDFs from this site, so it updates by itself after the daily sync. Nothing on the other website needs changing when a guide gets a new version.
 
