@@ -8,13 +8,15 @@
     </div>
     <script src="https://ubc-library-rc.github.io/rdm/embed/guide-box.js" defer></script>
 
-  The script turns the div into a box with a Download PDF button, an Open in new
-  tab button, a preview and the APA citation. The link inside the div is what
+  The script turns the div into a box with the guide's name, a Download PDF
+  button, an Open in new tab button, a preview and the APA citation. The box
+  uses the page's own font and text size. The link inside the div is what
   visitors see if the script can't load, so the page always works.
 
   Options on the div:
     data-guide="..."   the guide's id from _data/borealis_guides.yml (required)
-    data-intro="..."   the opening line (default: "Looking for a cheat sheet? Check out our one-pager!")
+    data-title="..."   the guide's name at the top of the box (default: its title in Borealis)
+    data-intro="..."   the line under the name (default: "Looking for a cheat sheet? Check out our one-pager!")
     data-preview="open"  show the preview open instead of closed
 
   The guide list (guides.json) and the PDFs come from the workshop site, which
@@ -28,19 +30,20 @@
   var DEFAULT_INTRO = "Looking for a cheat sheet? Check out our one-pager!";
 
   var CSS =
-    ".bgb{background:#eaf3fe;border-left:4px solid #183385;border-radius:4px;padding:16px 18px;margin:16px 0;font-size:16px;line-height:1.5;color:#2b2b2b;text-align:left}" +
-    ".bgb p{margin:0 0 10px}" +
-    ".bgb .bgb-buttons{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px}" +
-    ".bgb a.bgb-btn{display:inline-block;padding:6px 14px;border-radius:4px;font-size:15px;font-weight:600;line-height:1.4;text-decoration:none;border:1px solid #183385;box-shadow:none;text-shadow:none;background-image:none}" +
+    ".bgb{background:#eaf3fe;border-left:4px solid #183385;border-radius:4px;padding:14px 16px;margin:16px 0;font:inherit;color:inherit;text-align:left}" +
+    ".bgb p{margin:0 0 8px;font:inherit}" +
+    ".bgb .bgb-title{font-weight:700;font-size:1.15em;margin:0 0 4px}" +
+    ".bgb .bgb-buttons{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 8px}" +
+    ".bgb a.bgb-btn{display:inline-block;padding:5px 12px;border-radius:4px;font-family:inherit;font-size:1em;font-weight:700;line-height:1.4;text-decoration:none;border:1px solid #183385;box-shadow:none;text-shadow:none;background-image:none}" +
     ".bgb a.bgb-primary,.bgb a.bgb-primary:visited{background:#183385;color:#fff}" +
     ".bgb a.bgb-primary:hover,.bgb a.bgb-primary:focus{background:#264caf;border-color:#264caf;color:#fff}" +
     ".bgb a.bgb-outline,.bgb a.bgb-outline:visited{background:#fff;color:#183385}" +
     ".bgb a.bgb-outline:hover,.bgb a.bgb-outline:focus{background:#f2f6fc;color:#183385}" +
-    ".bgb details{margin:0 0 10px}" +
+    ".bgb details{margin:0 0 8px}" +
     ".bgb summary{cursor:pointer}" +
     ".bgb object{width:100%;height:800px;border:none;border-radius:6px;display:block;margin-top:8px;background:#fff}" +
-    ".bgb .bgb-cite{font-size:14px;margin:0}" +
-    ".bgb .bgb-cite a{word-break:break-all}";
+    ".bgb .bgb-cite{font-size:0.9em;margin:0}" +
+    ".bgb .bgb-cite a{overflow-wrap:anywhere}";
 
   function addStyles() {
     if (document.getElementById("bgb-styles")) return;
@@ -116,6 +119,7 @@
 
     box.textContent = "";
     box.classList.add("bgb");
+    box.appendChild(el("p", { class: "bgb-title" }, [box.getAttribute("data-title") || title]));
     box.appendChild(el("p", null, [box.getAttribute("data-intro") || DEFAULT_INTRO]));
     box.appendChild(el("div", { class: "bgb-buttons" }, [dl, open]));
     box.appendChild(details);
