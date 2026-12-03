@@ -104,6 +104,24 @@ If Borealis doesn't return these details, the box shows a short line with the DO
 
 One guide failing doesn't stop the others: the Action saves every guide that worked and marks the run red, so the problem is easy to spot.
 
+## Showing a guide on another website
+
+The same guide box can go on any web page, including WordPress, LibGuides or another library's site, with two lines of HTML. On WordPress, use a **Custom HTML** block (or the page's custom field, if that's where the old PDF line lives):
+
+```html
+<div class="borealis-guide" data-guide="file-naming">
+  <a href="https://doi.org/10.5683/SP4/SP73CF">File naming guide (PDF)</a>
+</div>
+<script src="https://ubc-library-rc.github.io/rdm/embed/guide-box.js" defer></script>
+```
+
+- `data-guide` is the guide's `id` from `_data/borealis_guides.yml`. The [test page](embed/demo.html) lists them all and shows how the box looks.
+- `data-intro="..."` changes the opening line, and `data-preview="open"` shows the preview open.
+- The link inside the box is a safety net: if the script can't load, visitors still get the DOI.
+- The box reads `embed/guides.json` and the PDFs from this site, so it updates by itself after the daily sync. Nothing on the other website needs changing when a guide gets a new version.
+
+The files are `embed/guide-box.js` (the box) and `embed/guides.json` (the guide list, built from the same data as the workshop pages). Neither needs editing to add a guide.
+
 ## Reusing this on another workshop site
 
 The same setup works on any of the Research Commons Jekyll workshop sites, and with any Dataverse repository, not just Borealis.

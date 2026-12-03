@@ -1,0 +1,26 @@
+---
+layout: null
+permalink: /embed/guides.json
+nav_exclude: true
+search_exclude: true
+---
+{%- comment -%}
+  The guide list for embed/guide-box.js, built from the same data the daily
+  Borealis sync writes. Nothing to edit here: add guides in _data/borealis_guides.yml.
+{%- endcomment -%}
+{
+{%- for g in site.data.borealis_guides.guides %}
+{%- assign info = site.data.borealis_versions[g.id] %}
+  {{ g.id | jsonify }}: {
+    "doi": {{ g.doi | remove_first: "doi:" | jsonify }},
+    "pdf": {{ g.path | jsonify }},
+    "filename": {{ info.filename | jsonify }},
+    "filesize": {{ info.filesize | jsonify }},
+    "title": {{ info.title | jsonify }},
+    "authors": {{ info.apa_authors | jsonify }},
+    "year": {{ info.year | jsonify }},
+    "version": {{ info.citation_version | default: info.version | jsonify }},
+    "updated": {{ info.release_date | jsonify }}
+  }{% unless forloop.last %},{% endunless %}
+{%- endfor %}
+}
