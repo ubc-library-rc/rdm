@@ -63,3 +63,6 @@ guides:
   - id: comprehensive-dmp
     doi: doi:10.5683/SP4/6HDO1Z
     path: content/guides/06_comprehensive-dmp_one-pager.pdf
+  - id: curators-checklist
+    doi: doi:10.5683/SP4/2DIFTN
+    path: content/guides/05-5_curators-checklist.pdf

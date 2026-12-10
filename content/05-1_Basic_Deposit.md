@@ -134,6 +134,8 @@ You can also describe the files with a description, title, and tags to help peop
 
 Click `Submit for Review` for the data curator to review your draft and publish your edits.
 
+{% include borealis-pdf.html id="curators-checklist" collapsed=true intro="Before you click Submit for Review, run through our curator's checklist!" extra='It lists what our curators check before publishing, so you can fix anything first.' %}
+
 Once a dataset is published, a **DOI** is assigned by Borealis to permanently identify the dataset.  
 
 A **[Preview URL](https://ubc-library-rc.github.io/rdm/content/05-2_Advanced_Deposit.html#2-preview-url)** can also be assigned to share with a journal and/or peer reviewers without publishing the data. 
