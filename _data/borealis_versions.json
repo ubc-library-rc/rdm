@@ -55,6 +55,20 @@
     "version": "1.0",
     "year": "2026"
   },
+  "curators-checklist": {
+    "apa_authors": "Barsky, E.",
+    "checksum": "3c230baf49879af2abe8cefd71548641",
+    "citation_version": "1",
+    "doi": "doi:10.5683/SP4/2DIFTN",
+    "file_id": 1298081,
+    "filename": "ubc_borealis_curators_checklist_version_1.pdf",
+    "filesize": 83456,
+    "path": "content/guides/05-5_curators-checklist.pdf",
+    "release_date": "2026-12-10",
+    "title": "University of British Columbia Borealis: data curator's checklist",
+    "version": "1.0",
+    "year": "2026"
+  },
   "data-dictionary": {
     "apa_authors": "Barsky, E., Hu, B., & Choy, V.",
     "checksum": "aba435278ff17bd34d36cc941ff34b18",
