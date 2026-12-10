@@ -24,6 +24,8 @@ Some users, such as data managers or curators, have more options to customize an
 
 {% include borealis-pdf.html id="role-allocation" collapsed=true intro='Setting up roles for your team? Check out our role allocation one-pager!' %}
 
+{% include borealis-pdf.html id="curators-checklist" collapsed=true intro="Reviewing deposits in your collection? Use our curator's checklist." %}
+
 
 ---
 
